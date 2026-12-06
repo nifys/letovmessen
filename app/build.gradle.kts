@@ -7,7 +7,7 @@ plugins {
 
 android {
     namespace = "com.letovgram.app"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.letovgram.app"
